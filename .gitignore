@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Data and artifacts (publish via Zenodo, not GitHub)
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.lmdb
+*.png
+*.jpg
+*.jpeg
+*.pdf
+outputs/
+results/
+checkpoints/
+tb_logs/
+wandb/
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Data/artifacts (kept out of code-only repo)
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.lmdb
+*.png
+*.jpg
+*.jpeg
+*.pdf
+outputs/
+results/
+checkpoints/
+tb_logs/
+wandb/
